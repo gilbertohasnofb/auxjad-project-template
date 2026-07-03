@@ -1,7 +1,6 @@
 from pathlib import Path
 
 import pytest
-import tomllib
 
 from src.utils import load_config  # adjust if your import path differs
 
