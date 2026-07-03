@@ -4,7 +4,7 @@ description = "Template for projects using Auxjad and Abjad."
 authors = [{name = "Gilberto Agostinho", email = "gilbertohasnofb@gmail.com"}]
 readme = "README.md"
 license = {file = "LICENSE"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 version = "1.0.0"
 dynamic = ["dependencies", "optional-dependencies"]
 
@@ -24,7 +24,7 @@ optional-dependencies.test = {file = ["requirements-test.txt"]}
 
 [tool.black]
 line-length = 100
-target-version = ["py310", "py311", "py312", "py313"]
+target-version = ["py311", "py312", "py313"]
 
 [tool.isort]
 profile = "black"

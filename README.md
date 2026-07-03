@@ -22,7 +22,7 @@ Setup project in `src/config/config.toml`. Options include:
 * For empty tags (e.g. subtitle or dedication), simply delete or comment out the configuration line
     
 **Requires**:
-* Python 3.12
+* Python 3.11+
 * LilyPond 2.24
 * Abjad 3.4
 * Auxjad 1.0.10
