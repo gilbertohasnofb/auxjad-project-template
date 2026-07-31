@@ -1,5 +1,5 @@
 [project]
-name = "auxjad-template-project"
+name = "auxjad-project-template"
 description = "Template for projects using Auxjad and Abjad."
 authors = [{name = "Gilberto Agostinho", email = "gilbertohasnofb@gmail.com"}]
 readme = "README.md"
@@ -9,9 +9,9 @@ version = "1.0.0"
 dynamic = ["dependencies", "optional-dependencies"]
 
 [project.urls]
-homepage = "https://github.com/reverting urls/auxjad-template-project"
-documentation = "https://github.com/reverting urls/auxjad-template-project"
-source = "https://github.com/reverting urls/auxjad-template-project"
+homepage = "https://github.com/gilbertohasnofb/auxjad-project-template"
+documentation = "https://github.com/gilbertohasnofb/auxjad-project-template"
+source = "https://github.com/gilbertohasnofb/auxjad-project-template"
 
 [tool.pytest.ini_options]
 pythonpath = "src"
