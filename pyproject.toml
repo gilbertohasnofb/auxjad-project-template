@@ -1,6 +1,6 @@
 [project]
 name = "auxjad-project-template"
-description = "Template for projects using Auxjad and Abjad."
+description = "Template for composition projects using Auxjad and Abjad."
 authors = [{name = "Gilberto Agostinho", email = "gilbertohasnofb@gmail.com"}]
 readme = "README.md"
 license = {file = "LICENSE"}
