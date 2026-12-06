@@ -20,10 +20,10 @@ To build the score, run:
 Score will be built in the `./build` directory, and will include `.ly`, `pdf`, and `.midi` files.
     
 **Requires**:
-* Python 3.11+
-* LilyPond 2.24
+* Python 3.11 or higher
+* LilyPond 2.24 or higher
 * Abjad 3.4
-* Auxjad 1.1.0
+* Auxjad 1.1.0 or higher
 
 Notes
 -----
