@@ -1,5 +1,5 @@
 name: Auxjad Template Project
-run-name: Auxjad Template Project | CI | ${{ github.actor }}
+run-name: CI | ${{ github.repository }} | ${{ github.actor }}
 
 on:
   push:
