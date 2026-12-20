@@ -34,4 +34,4 @@ Setup project in `src/config/config.toml`. Options include:
 * For landscape orientation, append `"landscape"` to `paper_size`, e.g. `"a4landscape"`
 * For empty tags (e.g. subtitle or dedication), simply delete or comment out the configuration line
 
-**IMPORTANT**: Remember to change or remove the `LICENSE` file if you are not happy with sharing your composition with the `MIT License`. In the section `[project]` of `pyproject.toml`, you may want to rename the project, author, email contact, as well as remove the `license` entry if you deleted the `LICENSE` file as per the comment above.
+**IMPORTANT**: Remember to change or remove the `LICENSE` file if you are not happy with sharing your composition with the `MIT License`. In the section `[project]` of `pyproject.toml`, you will also want to rename the project, author, email contact, as well as remove the `license` entry if you deleted the `LICENSE` file as per the comment above.
